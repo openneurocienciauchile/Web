@@ -14,4 +14,6 @@ lugar: Sala de Seminarios, Edificio BNI, Facultad de Medicina, Universidad de Ch
 zoom_link: https://tinyurl.com/2944cukn
 temas:
   - Tinnitus
+  - Otoneurología y audición
+  - Neurología clínica y traslacional
 ---
