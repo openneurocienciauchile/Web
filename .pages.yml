@@ -6,6 +6,10 @@ media:
 # (Pages CMS no soporta anchors YAML nativos, así que repetimos el bloque
 #  en cada colección. Copia-pega si añades un nuevo tema.)
 
+settings:
+  content:
+    merge: true   # conserva las claves del archivo que el formulario no declara
+
 content:
 
 # ── Noticias ────────────────────────────────────────────────────────────
@@ -55,7 +59,8 @@ content:
       - { name: image, label: Foto, type: image }
       - name: afiliacion
         label: "Centros y afiliación"
-        type: list
+        type: object
+        list: true
         description: "Centros, departamentos y laboratorios. Si agregas una URL, el texto queda enlazado (ej. al laboratorio: /laboratorios/lab-once/)."
         fields:
           - { name: texto, label: "Texto", type: string }
@@ -68,19 +73,12 @@ content:
         description: "Presentación del académico/a. Aparece como bloque desplegable en su perfil."
       - name: publicaciones
         label: Publicaciones
-        type: list
-        fields:
-          - { name: titulo,  label: Título,  type: string }
-          - { name: revista, label: Revista, type: string }
-          - { name: año,     label: Año,     type: number }
-          - { name: link,    label: Link,    type: string }
+        type: string
+        list: true
       - name: proyectos
         label: Proyectos
-        type: list
-        fields:
-          - { name: nombre,      label: Nombre,       type: string }
-          - { name: descripcion, label: Descripción,  type: text }
-          - { name: año,         label: Año,          type: number }
+        type: string
+        list: true
       - { name: body, label: Contenido, type: rich-text }
 
   # ── Laboratorios ──────────────────────────────────────────────────────────
@@ -103,7 +101,8 @@ content:
         description: "Escribe libremente los temas (ej. Tinnitus, Alzheimer, EEG, Coparentalidad). Se crean solos y aparecen en la nube de Temas. Reutiliza los que ya existen para no fragmentar."
       - name: directores
         label: "Directores (IPs)"
-        type: list
+        type: object
+        list: true
         fields:
           - { name: name,  label: "Nombre completo",                    type: string }
           - { name: email, label: "Correo electrónico",                  type: string }
@@ -175,8 +174,10 @@ content:
       - { name: title, label: Título de la página, type: string }
       - name: sections
         label: Secciones
-        type: list
+        type: object
+        list: true
         fields:
+          - { name: block, label: "Tipo de bloque (no cambiar)", type: string }
           - name: content
             label: Contenido
             type: object
@@ -185,12 +186,23 @@ content:
               - { name: image_alt, label: "Texto alternativo de la imagen (accesibilidad)",                      type: string }
               - { name: title,     label: "Título del bloque",                                                   type: string }
               - { name: subtitle,  label: "Subtítulo (ej: Facultad de Medicina · Universidad de Chile)",         type: string }
-              - { name: text,      label: "Texto principal",                                                     type: rich-text }
+              - { name: text,      label: "Texto principal (HTML)",                                              type: code }
               - { name: missions_title, label: "Encabezado de la lista de misiones",                             type: string }
               - name: missions
                 label: Misiones
-                type: list
+                type: string
+                list: true
                 description: "Una misión por línea."
+          - name: design
+            label: "Diseño (no cambiar)"
+            type: object
+            fields:
+              - { name: columns, label: "Columnas", type: string }
+              - name: spacing
+                label: "Espaciado"
+                type: object
+                fields:
+                  - { name: padding, label: "Padding", type: string, list: true }
 
   # ── Formación ─────────────────────────────────────────────────────────────
   - name: formacion
@@ -235,7 +247,7 @@ content:
   - name: contacto
     label: Contacto
     type: file
-    path: content/contacto/_index.md
+    path: content/contactos/_index.md
     format: yaml-frontmatter
     fields:
       - { name: title, label: Título,    type: string }
