@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "fuentes": [
     {
       "nombre": "Hayo Andrés Breinbauer Krebs",
@@ -139,7 +139,7 @@
     {
       "nombre": "Patricio Alejandro Olguín Aguilera",
       "orcid": "0000-0002-8847-4969",
-      "trabajos": 44
+      "trabajos": 45
     },
     {
       "nombre": "Paul Hinckley Délano Reyes",
@@ -187,6 +187,19 @@
       "tipo": "preprint",
       "miembros": [
         "Pablo Arturo Gaspar Ramos"
+      ],
+      "fuente": "orcid"
+    },
+    {
+      "anio": 2026,
+      "titulo": "A Systematic Review of Epidemiological Studies on Pesticide Exposure and Parkinson’s Disease in Latin America and the Caribbean",
+      "autores": "Azúa, F., Meza, C., Jorquera, S., <b>Olguín, P.</b>, Colombo, A., Lucero, B. &amp; Muñoz-Quezada, M. T.",
+      "revista": "Parkinson's Disease, 2026",
+      "doi": "10.1155/padi/8948470",
+      "url": "",
+      "tipo": "journal-article",
+      "miembros": [
+        "Patricio Alejandro Olguín Aguilera"
       ],
       "fuente": "orcid"
     },
