@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "fuentes": [
     {
       "nombre": "Hayo Andrés Breinbauer Krebs",
@@ -64,7 +64,7 @@
     {
       "nombre": "Eugenia Paola Morales Retamales",
       "orcid": "0000-0001-8914-2977",
-      "trabajos": 87
+      "trabajos": 88
     },
     {
       "nombre": "Felipe Humberto Salech Morales",
@@ -213,6 +213,19 @@
       "tipo": "journal-article",
       "miembros": [
         "Rodrigo Antonio Nieto Rojas"
+      ],
+      "fuente": "orcid"
+    },
+    {
+      "anio": 2026,
+      "titulo": "Alda-1 reduces chronic and post-deprivation nicotine intake in rats: impact of concurrent ethanol consumption on treatment efficacy",
+      "autores": "Solís-Egaña, F., Adasme-Reyes, S., Gutiérrez-Vega, I., Quilaqueo, M. E., Quintanilla, M. E., Vásquez, D., Herrera-Marschitz, M., Morales Retamales, P. &amp; Rivera-Meza, M.",
+      "revista": "Frontiers in Pharmacology, 17",
+      "doi": "10.3389/fphar.2026.1880813",
+      "url": "",
+      "tipo": "journal-article",
+      "miembros": [
+        "Eugenia Paola Morales Retamales"
       ],
       "fuente": "orcid"
     },
@@ -423,6 +436,19 @@
       "tipo": "journal-article",
       "miembros": [
         "Andrea Cristina Paula Lima"
+      ],
+      "fuente": "orcid"
+    },
+    {
+      "anio": 2026,
+      "titulo": "Methadone induces phospholipidosis and lysosomal dysfunction in astrocytes in vitro and in the developing brain",
+      "autores": "Contador, D., Berríos-Cárcamo, P., Gallardo, J., Acuña, R. A., De Gregorio, C., Aguirre-Muñoz, F., Urbina, F., González-Madrid, A., Núñez, S., Diaz, E., <b>Morales, P.</b>, Ponce-Henríquez, C., Herrera-Marschitz, M., Luarte, A., Alarcón-Zapata, P., Valenzuela-Martínez, I., Ezquer, M., Klein, A. D. &amp; Ezquer, F.",
+      "revista": "Journal of Advanced Research",
+      "doi": "10.1016/j.jare.2026.10.057",
+      "url": "",
+      "tipo": "journal-article",
+      "miembros": [
+        "Eugenia Paola Morales Retamales"
       ],
       "fuente": "orcid"
     },
